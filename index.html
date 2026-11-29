@@ -31,6 +31,18 @@
             margin: 0 auto;
         }
 
+        /* ================= 新增：主题图样式 ================= */
+        .hero-banner {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            margin-bottom: 30px;
+            display: block;
+            object-fit: cover;
+        }
+        /* =================================================== */
+
         header {
             text-align: center;
             margin-bottom: 40px;
@@ -287,6 +299,11 @@
 <body>
 
 <div class="container">
+    <!-- ================= 主题图插入位置 ================= -->
+    <!-- 这里使用了 Base64 编码直接嵌入图片，你也可以将 src 替换为你的图片URL，例如 src="./hero-banner.jpg" -->
+    <img class="hero-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQwMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3R5bGU9InN0b3AtY29sb3I6IzAxMzY0NDsiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6IzJjM2U1MDsiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPHBhdHRlcm4gaWQ9ImdyaWQiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxwYXRoIGQ9Ik0gNDAgMCBMIDAgMCAwIDQwIiBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiIHN0cm9rZS13aWR0aD0iMSIvPgogICAgPC9wYXR0ZXJuPgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2JnKSIgLz4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2dyaWQpIiAvPgogIDwhLS0g5rWB5Yqo5YWE5rWG5YWJ54K5IC0tPgogIDxjaXJjbGUgY3g9IjIwJSIgY3k9IjUwJSIgcj0iMTUwIiBmaWxsPSIjY2U1N2MxIiBvcGFjaXR5PSIwLjMiIGZpbHRlcj0iYmx1cig0MHB4KSIgLz4KICA8Y2lyY2xlIGN4PSI4MCUiIGN5PSI0MCUiIHI9IjEwMCIgZmlsbD0iIzM0OThkYiIgb3BhY2l0eT0iMC4yIiBmaWx0ZXI9ImJsdXIoMzBweCkiIC8+CiAgPCEtLSDkuK3lpK7mloflrZcgLS0+CiAgPHRleHQgeD0iNTAlIiB5PSI0NSUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSI0MiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGxldHRlci1zcGFjaW5nPSIyIj5YSVRMVSEgUmVzZWFyY2ggJmFtcDsgQUkgQWdlbnQ8L3RleHQ+CiAgPHRleHQgeD0iNTAlIiB5PSI1OCUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZmlsbD0iI2NlNTdjMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgbGV0dGVyLXNwYWNpbmc9IjQiPkZJTkRJTkcgU1VQRVJWSVNPUlMgU01BUlRFUjwvdGV4dD4KPC9zdmc+" alt="XJTLU Research & AI Agent Theme Banner">
+    <!-- =================================================== -->
+
     <header>
         <h1>Research Presentation</h1>
         <div class="subtitle">Project Outline & Study Design</div>
@@ -296,7 +313,7 @@
     <div class="section-card">
         <h2><span class="number">1</span> Background & Problem</h2>
         <ul>
-            <li><strong>Background information:</strong>As a new PG student of AIAT, we had a mission to <strong>find a supervisor</strong> in our Academy. We found that it wastes a lot of time to find a supervisor in <strong>school official website</strong>, so we create an <strong>agent</strong> for students who also face this problem. </li>
+            <li><strong>Background information:</strong> As a new PG student of AIAT, we had a mission to <strong>find a supervisor</strong> in our Academy. We found that it wastes a lot of time to find a supervisor in <strong>school official website</strong>, so we create an <strong>agent</strong> for students who also face this problem. </li>
             <li><strong>Hypothesis:</strong> The AI agent is more effective than the official school website for finding supervisors.</li>
         </ul>
     </div>
